@@ -61,8 +61,6 @@ You must have noticed special annotations @EPContext and @EPContainer around the
 
 During compilation phase Java compiler will delegate all java files annotated with @EPContext to event plus library for special purpose processing and will go through further code generation and sub sequential compilation phases behind the curtain. During compilation compiler will also generate deployment descriptors to deploy the generated code. Below is the deployment descriptor generated post compilation phase.
 
-```xml
-
 ```
 <?xml version='1.0'?>
 <Context name='StockQuoteAnalyzer' xmlns='http://code.google.com/p/event-plus'>
@@ -99,7 +97,6 @@ During compilation phase Java compiler will delegate all java files annotated wi
 	</Container>
 </Context>
 
-```
 ```
 
 
