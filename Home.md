@@ -25,7 +25,7 @@
 
 You will just need to write some simple java interfaces defining your business problem and rest is on us. EventPlus will trick the Java compiler to generate code to be deployed. Check the example [here](EventPlus.md).
 
-Check out the Repository [SVN](http://event-plus.googlecode.com/svn/trunk/)
+Check out the Repository [GIT](https://github.com/biswardas/event-plus)
 
 ### How does it work? ###
 
