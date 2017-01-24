@@ -1,4 +1,4 @@
-### What is Event Plus? ###
+### What is EventPlus? ###
 [**`EventPlus`**](Index) is a real-time event processing, attribution language and dependency management framework to observe and react to any fast moving information. Designed primarily keeping financial market in focus. Typical use cases include risk management, portfolio management, margin call & to trigger barrier events. However can be used in other industries for alike use cases dealing with real-time information like traffic,weather. It can run inside in any JVM / Application container or run in its standalone JVM and / or distributed across multiple hardware/operating systems. See [case studies](CaseStudies) to get an understanding of the framework and its capabilities.
 
 ### Features ###
