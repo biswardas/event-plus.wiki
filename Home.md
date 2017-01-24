@@ -23,7 +23,7 @@
 
 ### What do I do to get started? ###
 
-You will just need to write some simple java interfaces defining your business problem and rest is on us. EventPlus will trick the Java compiler to generate code to be deployed. Check the example [here](EventPlus.md).
+You will just need to write some simple java interfaces defining your business problem and rest is on us. EventPlus will trick the Java compiler to generate code to be deployed. Check the example [here](EventPlus).
 
 Check out the Repository [GIT](https://github.com/biswardas/event-plus)
 
