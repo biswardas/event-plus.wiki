@@ -5,7 +5,7 @@
 
   * Framework is inspired by System On Chip hardware architecture, It has grid solution,messaging,distributed computing all features embedded. Allowing developer to completely focus on business objective.
   * Framework is highly multi-threaded and uses parallel computing whenever its possible for it to do so. This is achieved behind the developers knowledge in-fact developer does not need to directly deal with threads. It offers configuration to control how much computing cores you like to dedicate to certain activities.
-  * Framework is also multiprocessing capable and can spawn across hardware to effectively use hardware pool. Every node in the processing graph is independent in nature and can run in a remote process.
+  * Framework is also multiprocessing capable and can spawn across hardware to effectively use hardware pool. Every node in the processing graph is independent in nature and can run in an independent process.
   * Framework has transaction & flow control inbuilt and is used to throttle and maintain consistency as required.
   * Your business code remain yours except rare scenarios you don't have to import eventplus packages in your code base. That gives you complete liberty to move away without paying any residual penalty for trying this. By concept `EventPlus` encapsulates your business problem and do not get married to your business logic.
   * Highly extensible and offers different plugin points to extend and add special behavior without modifying underlying source code.
