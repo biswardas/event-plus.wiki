@@ -21,7 +21,7 @@
 
 
 
-### What do I do to get started? ###
+### Get started ###
 
 You will just need to write some simple java interfaces defining your business problem and rest is on us. EventPlus will trick the Java compiler to generate code to be deployed. Check the example [here](EventPlus).
 
