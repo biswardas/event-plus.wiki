@@ -59,7 +59,7 @@ public interface StockQuoteAnalyzer {
 
 You must have noticed special annotations @EPContext and @EPContainer around the interfaces right? Yes that's where the magic begins. As we compile this interface just like as if any other standard java program Java compiler will generate special code wiring all the dependencies and deployment descriptors required to forward propagate the dependencies.
 
-During compilation phase Java compiler will delegate all java files annotated with @EPContext to event plus library for special purpose processing and will go through further code generation and subsequential compilation phases under the hood. During compilation it will also generate deployment descriptors to deploy the generated code. Below is the deployment descriptor generated post compilation phase.
+During compilation phase Java compiler will delegate all java files annotated with @EPContext to eventplus library for special purpose processing and will go through further code generation and subsequential compilation phases under the hood. During compilation it will also generate deployment descriptors to deploy the generated code. Below is the deployment descriptor generated post compilation phase.
 
 ```
 <?xml version='1.0'?>
@@ -100,8 +100,8 @@ During compilation phase Java compiler will delegate all java files annotated wi
 ```
 
 
-Check out event plus package from [Event Plus](http://event-plus.googlecode.com/svn/trunk/) to your preferred directory and build with
-[Ant](http://ant.apache.org/). We are compiling the event plus binary first (this will be once) followed by the example here.
+Check out eventplus package from [EventPlus](https://github.com/biswardas/event-plus) to your preferred directory and build with
+[Ant](http://ant.apache.org/). We are compiling the eventplus binary first (this will be once) followed by the example here.
 
 ```
 C:\Users\Biswa\workspace\EventPlus>ant
@@ -217,4 +217,4 @@ C:\Users\Biswa\workspace\EventPlus\examples\StockQuoteAnalyzer>
 ```
 ![http://event-plus.googlecode.com/svn/trunk/examples/StockQuoteAnalyzer/epclient.png](http://event-plus.googlecode.com/svn/trunk/examples/StockQuoteAnalyzer/epclient.png)
 
-**Congratulations** Now its time to get hands dirty, learn [EventPlus](EPLanguage.md) here.
+**Congratulations** Now its time to get hands dirty, learn [EventPlus](EPLanguage) here.
