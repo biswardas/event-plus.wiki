@@ -59,7 +59,7 @@ public interface StockQuoteAnalyzer {
 
 You must have noticed special annotations @EPContext and @EPContainer around the interfaces right? Yes that's where the magic begins. As we compile this interface just like as if any other standard java program Java compiler will generate special code wiring all the dependencies and deployment descriptors required to forward propagate the dependencies.
 
-During compilation phase Java compiler will delegate all java files annotated with @EPContext to event plus library for special purpose processing and will go through further code generation and sub sequential compilation phases behind the curtain. During compilation compiler will also generate deployment descriptors to deploy the generated code. Below is the deployment descriptor generated post compilation phase.
+During compilation phase Java compiler will delegate all java files annotated with @EPContext to event plus library for special purpose processing and will go through further code generation and subsequential compilation phases under the hood. During compilation it will also generate deployment descriptors to deploy the generated code. Below is the deployment descriptor generated post compilation phase.
 
 ```
 <?xml version='1.0'?>
