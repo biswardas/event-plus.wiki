@@ -1,6 +1,6 @@
 ### Case Studies ###
 
-  * **Best Bid Ask** Merging quotes from different market and providing best quote to client and calculating simple profit and loss. Checkout the [example](EventPlus.md).
+  * **Best Bid Ask** Merging quotes from different market and providing best quote to client and calculating simple profit and loss. Checkout the [example](EventPlus).
 
   * **Option Valuations** Compute complex financial parameters dependent on multiple moving parameters in a consistent manner. Check out the [example](http://event-plus.googlecode.com/svn/trunk/examples/OptionValuation/) integrated with [JQuantlib](http://www.jquantlib.org/). You are free to use your own library.
 
@@ -15,3 +15,5 @@
   * **Portfolio Management** Manages portfolio and computes Risk / PNL real time.
 
   * **Ticker Plant** Run custom ticker plant for synthetic symbols.
+
+  * **Margin Call** Trigger margin call to post more cash/collateral as required.
