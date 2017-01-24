@@ -116,9 +116,6 @@ clean:
     [mkdir] Created dir: C:\Users\Biswa\workspace\EventPlus\dist
 
 download-dependency:
-      [get] Getting: http://repo1.maven.org/maven2/pcj/pcj/1.2/pcj-1.2.jar
-      [get] To: C:\Users\Biswa\workspace\EventPlus\lib\pcj-1.2.jar
-      [get] Not modified - so not downloaded
       [get] Getting: http://repo1.maven.org/maven2/junit/junit/4.11/junit-4.11.jar
       [get] To: C:\Users\Biswa\workspace\EventPlus\lib\junit-4.11.jar
       [get] Not modified - so not downloaded
