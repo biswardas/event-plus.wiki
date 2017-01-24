@@ -12,7 +12,7 @@
   * Not tied to any particular application container or any framework. Can be integrated with any other library you may wish.
 
 ### What is not Event Plus? ###
-  * This is not a substitute to CEP [Esper](http://esper.codehaus.org/)/[Drools Fusion](http://www.jboss.org/drools/drools-fusion.html) how ever can work with either if your business problem demands such.
+  * This is not a substitute to CEP i.e. [Esper](http://esper.codehaus.org/)/[Drools Fusion](http://www.jboss.org/drools/drools-fusion.html) how ever can work with either if your business problem demands such.
   * This is not a GUI program, Though there is a simple viewer packaged in library can be used for debugging.
   * This is not a rule engine, However certain aspects of rule engine are embedded in behavior and it can encapsulate any rule engine you may like to use along with this.
   * I heard [Spring](http://www.springsource.org/) also has dependency stuff, Is this just like that? NO see case studies to get an understanding about this.
