@@ -1,5 +1,5 @@
 ### What is Event Plus? ###
-**`EventPlus`** is a real-time event processing, attribution language and dependency management framework to observe and react to any fast moving information. Designed primarily keeping financial market in focus. Typical use cases include risk management, portfolio management, margin call & to trigger barrier events. However can be used in other industries for alike use cases dealing with real-time information like traffic,weather. It can run inside in any JVM / Application container or run in its standalone JVM and / or distributed across multiple hardware/operating systems. See [case studies](CaseStudies) to get an understanding of the framework and its capabilities.
+[**`EventPlus`**](Index) is a real-time event processing, attribution language and dependency management framework to observe and react to any fast moving information. Designed primarily keeping financial market in focus. Typical use cases include risk management, portfolio management, margin call & to trigger barrier events. However can be used in other industries for alike use cases dealing with real-time information like traffic,weather. It can run inside in any JVM / Application container or run in its standalone JVM and / or distributed across multiple hardware/operating systems. See [case studies](CaseStudies) to get an understanding of the framework and its capabilities.
 
 ### Features ###
 
@@ -20,6 +20,8 @@
   * This is not a database, it ships one `JDBC` driver to interact with your runtime remotely. The driver is a limited `JDBC` implementation. You can use the eventplus api to communicate with containers remotely.
 
 
+
+***
 
 ### Get started ###
 
@@ -76,6 +78,10 @@ public class YourWorld {
 	}
 }
 ```
+
+***
+
+* [**Index**](Index)
 
 ### Contributors ###
 **Biswa Das** [![](http://www.linkedin.com/img/webpromo/btn_in_20x15.png)](http://www.linkedin.com/pub/biswa-das/7/341/27/)
