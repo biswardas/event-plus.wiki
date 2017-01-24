@@ -10,10 +10,8 @@
 
   * **Barrier Processing** Detects [barrier](http://www.investopedia.com/terms/b/barrieroption.asp) breaches for complex options.
 
-  * **Margin Calculation** Calculates clients portfolio margin and notifies any additional margin requirement in real time.
+  * **Margin Call** Calculates clients portfolio margin and notifies any additional margin requirement in real time.
 
   * **Portfolio Management** Manages portfolio and computes Risk / PNL real time.
 
   * **Ticker Plant** Run custom ticker plant for synthetic symbols.
-
-  * **Margin Call** Trigger margin call to post more cash/collateral as required.
