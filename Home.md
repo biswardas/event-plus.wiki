@@ -55,7 +55,7 @@ public interface HelloWorld {
 
 ```
 
-Your business code to interact with above interface.
+Your business code to interact with above container with an API you are already familiar with. Same could be achieved low level EP API (we will talk later).
 
 ```
 package generator;
