@@ -17,7 +17,7 @@
   * This is not a rule engine, However certain aspects of rule engine are embedded in behavior and it can encapsulate any rule engine you may like to use along with this.
   * I heard [Spring](http://www.springsource.org/) also has dependency stuff, Is this just like that? NO see case studies to get an understanding about this.
   * Is it another language? No However syntactically you can think it like restricted version of Java where the compiler generates special code to achieve your business objective.
-  * This is not a database, it ships one `JDBC` driver to interact with your container remotely. The driver is a limited `JDBC` implementation. You can use the event plus api to communicate with containers remotely.
+  * This is not a database, it ships one `JDBC` driver to interact with your runtime remotely. The driver is a limited `JDBC` implementation. You can use the eventplus api to communicate with containers remotely.
 
 
 
