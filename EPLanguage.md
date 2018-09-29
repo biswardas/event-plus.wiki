@@ -187,23 +187,13 @@ If you look at the container below fahrenheit attribute is dependent on celsius 
 		public Double fahrenheit= (celsius*9/5)+32;
 	}
 ```
-How do I introduce dependencies where exists a self dependency. Let say I want to record min/max temperature recorded.
+How do I introduce dependencies where exists a self dependency. Let say I want to record min/max temperature recorded. now 
+We are getting into serious business circular dependency!! Scary in real-time business, Dont worry we have all figured it out. Let's look at the example below. If you look at the method below we are taking all inputs we care about in the formal arguments. Don't worry about the spelling mistake you see. And the name of the formal argument must be same as member argument in order compiler to succeed. Else compilation will fail though you may be seeing it all good in Eclipse. Oh Yes we yet have to talk about [development environment](IDE.md).
 ```
 	@EPContainer()
 	public interface Weather{
 		public Double celsius = null;
 		public Double fahrenheit= (celsius*9/5)+32;
-                //public Double maxTemprature = maxTemprature > fahrenheit?maxTemprature :fahrenheit; //Compilation failure
-	}
-```
-
-Remember we spoke about we can use class instead of interface. Now its the time to look into class. Also we need to use class when exists a complex calculation which can not be in lined with a single initialization expression. If you look at the method below we are taking all inputs we care about in the formal arguments. And the name of the formal argument must be same as member argument in order compiler to succeed. Else compilation will fail though you may be seeing it all good in Eclipse. Oh Yes we yet have to talk about [development environment](IDE.md).
-
-```
-	@EPContainer()
-	public class Weather{
-		public Double celsius = null;
-		public Double fahrenheit= (Celsius*9/5)+32;
                 public Double maxTemprature(Double maxTemprature,Double fahrenheit){
                  if(maxTemprature==null){
                   return fahrenheit;
@@ -226,8 +216,8 @@ with your already existing business code.
 
 ```
 	@EPContainer()
-	public class Weather{
-                //Lets mark it static so we do not end up creating converter object for every entry.
+	public interface Weather{
+                //Lets mark it static so we do not end up creating converter object for every container entry.
                 //Thread safety of any helper object if onto you.
                 @EPAttribute(type=AttrType.Static)
 		public Converted myConverter = new Converter();
