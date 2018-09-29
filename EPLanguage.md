@@ -55,7 +55,7 @@ public interface StockQuoteAnalyzer {
 
 
   * **Relationships**
-    1. **Inheritance** One container inherits all attributes and its entries as specified by extends and/or implements.
+* **Inheritance** One container inherits all attributes and its entries as specified by extends and/or implements.
 ```
 	@EPContext
 	public interface QuickCheck {
@@ -72,7 +72,9 @@ public interface StockQuoteAnalyzer {
 		}
 	}
 ```
-    1. **Union** Container merges all attributes and values both vertically and horizontally. Let take example below. Container AB inherits both A and B. AB has now 4 attributes `a1,a2,b1,b2` and assume A has 4 entries and B has 5 entries then AB will have 9 entries all together. Value of attributes from other containers will be defaulted in AB container. **If container A and B hosting entries with same identity then records will be merged ending with only 5 entries.** Mode of union can be configured to Substitute(default),Merge,Ignore.
+* **Union** Container merges all attributes and values both vertically and horizontally. Let take example below. Container AB inherits both A and B. AB has now 4 attributes `a1,a2,b1,b2` and assume A has 4 entries and B has 5 entries then AB will have 9 entries all together. Value of attributes from other containers will be defaulted in AB container.     
+* If container A and B hosting entries with same identity then records will be merged ending with only 5 entries.
+* Mode of union can be configured to Substitute(default),Merge,Ignore.
 ```
 	@EPContext
 	public interface UnionDemo {
@@ -91,8 +93,8 @@ public interface StockQuoteAnalyzer {
 		}
 	}
 ```
-    1. **Join** Relational Join allows to join only 2 containers on certain key. Merge mode Union is a very restrictive form of Join  and can join more than 2 containers. Its recommended to use Union in place of Join where ever possible.
-    1. **Subscription** This is a special form of relation ship between containers. Entries of one container create on demand subscription on other container and the server container fulfills the obligation based on the sink container request. If you look at the code snippet below here Portfolio is Sink container requesting to container NYSE through a Subscriber attribute named nysePrice.
+* **Join** Relational Join allows to join only 2 containers on certain key. Merge mode Union is a very restrictive form of Join  and can join more than 2 containers. Its recommended to use Union in place of Join where ever possible.
+* **Subscription** This is a special form of relation ship between containers. Entries of one container create on demand subscription on other container and the server container fulfills the obligation based on the sink container request. If you look at the code snippet below here Portfolio is Sink container requesting to container NYSE through a Subscriber attribute named nysePrice.
 ```
 	@EPContext
 	public interface StockQuoteAnalyzer {
@@ -122,8 +124,8 @@ public interface StockQuoteAnalyzer {
 ```
 
   * **Container Entry**  Container entry is equivalent to a database record.
-    1. **Entry Identity** Each entry in one container has a unique identity which `EventPlus` run-time uses to track the entry during its life cycle. As a developer you need the same id to modify the attribute values or delete the entry from the container.
-    1. **Identity Conflicts** In the event of your container subscribes to more that 2 containers hosting conflicting identity sequence then there is a configuration option `resolve.identity.conflicts` to be used to resolve the conflicts. However we will lose our flexibilities to track the record by our designated identifier in the subsequent downstream containers.
+* **Entry Identity** Each entry in one container has a unique identity which `EventPlus` run-time uses to track the entry during its life cycle. As a developer you need the same id to modify the attribute values or delete the entry from the container.
+* **Identity Conflicts** In the event of your container subscribes to more that 2 containers hosting conflicting identity sequence then there is a configuration option `resolve.identity.conflicts` to be used to resolve the conflicts. However we will lose our flexibilities to track the record by our designated identifier in the subsequent downstream containers.
 
   * **Container types**
     1. **Static** Hosts only static attributes. Static attributes do not propagate during inheritance unless defined in a Static container. So this container offers re-usability of static attributes across your solution space.
