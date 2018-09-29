@@ -244,7 +244,7 @@ By defining like below whenever taxRate is changed its applied universally to al
 		public Double tax= income*taxRate/100;
 	}
 ```
-Cant we have done this? Yes and NO. You can inherit any interfaces/classes as Java language allows without marked with @EPContainer the members and attributes will just behave as helper members and can not propel any forward dependencies. In the sample example below there is no way taxRate can be changed without rebuilding code. OK you can argue "I can code in certain way so that i can change the value of it without rebuilding. Let say changing Integer with AtomicInteger." Still NO yes you can change the value of it but it will just introduce inconsistencies.
+Cant we have done this? Yes and NO. You can inherit any interfaces/classes as Java language allows without marked with @EPContainer the members and attributes will just behave as helper members and can not propel any forward dependencies. In the sample example below there is no way taxRate can be changed without rebuilding code. OK you can argue "I can code in certain way so that i can change the value of it without rebuilding. Let say changing Integer with AtomicInteger." Still NO yes you can change the value of it and subsequent mutations will start seeing the new value however the change itself will not push any recomputations.
 ```
 	public interface Constant{
 		public Integer taxRate= 10.0;
