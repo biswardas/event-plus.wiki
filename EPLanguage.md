@@ -211,8 +211,7 @@ We are getting into serious business circular dependency!! Scary in real-time bu
 	}
 ```
 
-All good till now how ever I do not want to rewrite my business logic again its all coded already. Fair enough lets rewrite the example above
-with your already existing business code.
+All good till now how ever I do not want to rewrite my business logic again it's all coded already. Fair enough let's rewrite the example above with your already existing business code. Remember we either help or get our self off the way. That promise goes all the way.
 
 ```
 	@EPContainer()
@@ -220,7 +219,7 @@ with your already existing business code.
                 //Lets mark it static so we do not end up creating converter object for every container entry.
                 //Thread safety of any helper object if onto you.
                 @EPAttribute(type=AttrType.Static)
-		public Converted myConverter = new Converter();
+		public Converter myConverter = new Converter();
 		public Double celsius = null;
 		public Double fahrenheit= myConverter.conert(celsius);
 	}
